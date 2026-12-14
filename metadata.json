@@ -1,0 +1,6 @@
+{
+  "name": "Arrow Escape",
+  "description": "Minimalist directional arrow path puzzle game with handcrafted levels, procedural generator, timer mode, smart hints, and custom level editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
